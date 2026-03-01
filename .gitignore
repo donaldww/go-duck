@@ -1,0 +1,50 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Build output dirs (common names)
+/bin/
+_build/
+dist/
+
+# Coverage and profiling output
+coverage.out
+*.coverprofile
+*.prof
+
+# Dependency vendor directory (uncomment if you vendor dependencies)
+# vendor/
+
+# Go workspace file (optional to ignore if you don't want it in VCS)
+go.work
+
+# Editor/IDE files
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+
+# Vim swap files, Emacs tmp files, editor backups
+*~
+*.swp
+*.swo
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Test, logs and temporary files
+*.log
+tmp/
+temp/
+
+# Ignore real env files, but not examples
+.env
+*.env
+!.env.example
+!.secrets.env.example
