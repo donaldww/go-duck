@@ -10,6 +10,8 @@
 /bin/
 _build/
 dist/
+task/checksum
+.task/checksum
 
 # Coverage and profiling output
 coverage.out
