@@ -1,0 +1,15 @@
+version: '3'
+
+vars:
+  BIN_DIR: bin
+  CMD_PKG: ./cmd/duck
+  BINARY: duck
+
+tasks:
+  build:
+    desc: Build the app and put the binary into bin/
+    cmds:
+      - mkdir -p {{.BIN_DIR}}
+      - go build -o {{.BIN_DIR}}/{{.BINARY}} {{.CMD_PKG}}
+    sources:
+      - cmd/**
